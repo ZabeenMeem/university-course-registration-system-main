@@ -1,4 +1,4 @@
-# CAT201 Project: University Course Registration System
+# CSE327 Project: University Course Registration System
 
 ## Problem Statements
 In many universities, the course registration process is often manual, tedious, and inefficient, both for students and lecturers. This system aims to streamline the process, providing a more efficient and user-friendly interface for both students and lecturers to interact with. By creating a digital platform, it solves the problem of mismanagement and delays during course registrations, thereby improving the overall academic experience.
